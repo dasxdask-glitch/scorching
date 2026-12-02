@@ -1,0 +1,10 @@
+{
+  "scorching_star_loop": {
+    "sounds": [
+      {
+        "name": "scorchingstar:scorching_star_loop",
+        "stream": false
+      }
+    ]
+  }
+}
